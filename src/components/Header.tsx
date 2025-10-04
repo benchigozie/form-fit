@@ -1,9 +1,46 @@
+import logoImage from '../../public/images/logo.png';
+import Link from 'next/link';
+import Image from 'next/image';
+import Hamburger from './Hamburger';
+
+
 function Header() {
   return (
-    <header>
-        <a href="">
-          <img src="" alt="" />
-        </a>
+    <header className='fixed w-full px-2 md:px-4 py-3 z-30'>
+      <div className='flex justify-between items-center max-w-(--max-width) mx-auto'>
+        <Link href="/">
+          <div className='glass p-2 rounded-md'>
+            <Image alt="" src={logoImage} className='w-10' />
+          </div>
+        </Link>
+        <nav className='glass py-3 md:px-3 lg:px-28 rounded-md w-[min(70%,700px)] hidden md:block'>
+          <ul className='flex gap-4 justify-around'>
+            <li className='font-primary'>
+              <Link href="/">Home</Link>
+            </li>
+            <li>
+              <Link href="/">About</Link>
+            </li>
+            <li>
+              <Link href="/">Pricing</Link>
+            </li>
+            <li>
+              <Link href="/">Contact</Link>
+            </li>
+            <li>
+              <Link href="/">Programs</Link>
+            </li>
+          </ul>
+        </nav>
+        <div className='glass p-[6px] rounded-md hidden md:block'>
+          <button className='bg-my-deep-blue px-4 py-[6px] hover:bg-my-light-blue transition-colors duration-300 hover:cursor-pointer'>
+            Let's Go
+          </button>
+        </div>
+        <div className='md:hidden'>
+          <Hamburger />
+        </div>
+      </div>
     </header>
   )
 }

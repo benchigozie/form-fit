@@ -1,8 +1,11 @@
+import Hero from "@/components/Hero";
+
 function Home() {
   console.log("Home page rendered");
   return (
-    <div>Home</div>
+   <Hero />
   )
 }
+
 
 export default Home;

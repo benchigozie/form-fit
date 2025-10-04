@@ -19,6 +19,15 @@ const eslintConfig = [
       "build/**",
       "next-env.d.ts",
     ],
+    //review this later doesnt seem to be working
+    plugins: {
+      "@typescript-eslint": require("@typescript-eslint/eslint-plugin"),
+    },
+    rules: {
+      "no-unused-vars": "warn", 
+      "@typescript-eslint/no-unused-vars": ["warn"],
+    },
+    //stop here
   },
 ];
 
