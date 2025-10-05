@@ -6,6 +6,7 @@ import hero1 from "../../public/images/subhero1.webp";
 import hero2 from "../../public/images/subhero2.webp";
 import hero3 from "../../public/images/subhero3.webp";
 import hero4 from "../../public/images/subhero4.webp";
+import Link from "next/link";
 
 
 
@@ -32,15 +33,17 @@ function Hero() {
                 transition={{ duration: 0.8, ease: "easeOut" }}
             ><span className="text-my-light-blue">TRANSFORM</span> YOUR MIND. BUILD YOUR DREAM <span className="text-my-light-blue">BODY.</span></motion.h1>
             <motion.div
-                className="z-10 mt-8 flex gap-3"
+                className="z-30 mt-8 flex gap-3"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 2, ease: "easeOut" }}
             >
                 <button className="bg-my-deep-blue hover:bg-my-light-blue p-3 cursor-pointer">Start your journey</button>
                 <button className="bg-my-orange-white  hover:bg-my-blue-white text-my-gray p-3 cursor-pointer">
-                    <PlayCircle className="w-5 h-5 text-my-gray inline mr-2" />
-                    Watch Video
+                    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                        <PlayCircle className="w-5 h-5 text-my-gray inline mr-2" />
+                        Watch Video
+                    </a>
                 </button>
             </motion.div>
             <div className="bg-black/50 w-screen h-screen absolute"></div>

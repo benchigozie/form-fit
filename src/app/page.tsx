@@ -1,9 +1,13 @@
+import About from "@/components/About";
 import Hero from "@/components/Hero";
 
 function Home() {
   console.log("Home page rendered");
   return (
-   <Hero />
+    <div>
+      <Hero />
+      <About />
+    </div>
   )
 }
 

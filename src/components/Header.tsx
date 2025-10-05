@@ -4,16 +4,17 @@ import Image from 'next/image';
 import Hamburger from './Hamburger';
 
 
+
 function Header() {
   return (
-    <header className='fixed w-full px-2 md:px-4 py-3 z-30'>
+    <header className='fixed w-full px-2 md:px-4 py-3 z-40'>
       <div className='flex justify-between items-center max-w-(--max-width) mx-auto'>
         <Link href="/">
-          <div className='glass p-2 rounded-md'>
+          <div className='glass backdrop-blur-md bg-white/30 p-2 rounded-md'>
             <Image alt="" src={logoImage} className='w-10' />
           </div>
         </Link>
-        <nav className='glass py-3 md:px-3 lg:px-28 rounded-md w-[min(70%,700px)] hidden md:block'>
+        <nav className='glass backdrop-blur-md bg-white/30 py-3 md:px-3 lg:px-28 rounded-md w-[min(70%,700px)] hidden md:block'>
           <ul className='flex gap-4 justify-around'>
             <li className='font-primary'>
               <Link href="/">Home</Link>
@@ -32,7 +33,7 @@ function Header() {
             </li>
           </ul>
         </nav>
-        <div className='glass p-[6px] rounded-md hidden md:block'>
+        <div className='glass backdrop-blur-md bg-white/30 p-[6px] rounded-md hidden md:block'>
           <button className='bg-my-deep-blue px-4 py-[6px] hover:bg-my-light-blue transition-colors duration-300 hover:cursor-pointer'>
             Let's Go
           </button>

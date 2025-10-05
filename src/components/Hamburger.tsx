@@ -9,7 +9,7 @@ function Hamburger() {
     const [open, setOpen] = useState(false);
 
     return (
-        <div className="relative glass p-2 rounded-md hover:cursor-pointer" onClick={() => setOpen(!open)}>
+        <div className="relative glass backdrop-blur-md bg-white/30 p-2 rounded-md hover:cursor-pointer" onClick={() => setOpen(!open)}>
             <button
                 className="w-6 h-6 flex flex-col justify-center items-center"
             >
