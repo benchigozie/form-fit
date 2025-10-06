@@ -6,7 +6,7 @@ function About() {
     return (
         <section className="bg-my-gray">
             <div className="max-w-(--max-width) mx-auto">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 py-20">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 py-20 px-4">
                     <div className="">
                         <Image src={aboutImage} alt="about Image" />
                     </div>
