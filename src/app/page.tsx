@@ -1,5 +1,6 @@
 import About from "@/components/About";
 import Hero from "@/components/Hero";
+import Programs from "@/components/Programs";
 import Testimonials from "@/components/Testimonials";
 import Why from "@/components/Why";
 
@@ -11,6 +12,7 @@ function Home() {
       <About />
       <Why />
       <Testimonials />
+      <Programs />
     </div>
   )
 }
