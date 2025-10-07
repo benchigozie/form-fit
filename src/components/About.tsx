@@ -11,12 +11,12 @@ function About() {
                         <Image src={aboutImage} alt="about Image" />
                     </div>
                     <div className="flex flex-col">
-                        <h2 className="text-3xl md:text-6xl font-secondary mb-4">
+                        <h2 className="md:text-start text-center text-3xl md:text-6xl font-secondary mb-4">
                             BECOME A WARRIOR
                         </h2>
-                        <p className="text-xl">We are dedicated to helping individuals achieve their health and wellness goals through expert guidance, state-of-the-art equipment, and a supportive community. More than just a place towork out, FormFit represents a lifestyle committed to strength, balance, and personal growth.</p>
+                        <p className="text-base md:text-xl">We are dedicated to helping individuals achieve their health and wellness goals through expert guidance, state-of-the-art equipment, and a supportive community. More than just a place towork out, FormFit represents a lifestyle committed to strength, balance, and personal growth.</p>
                         <div>
-                            <ul className="list-disc marker:text-my-deep-blue pl-5 flex gap-10 text-lg mt-4">
+                            <ul className="list-disc marker:text-my-deep-blue pl-5 flex gap-10 md:text-lg mt-4">
                                 <div>
                                     <li>Boxing</li>
                                     <li>Bodybuilding</li>

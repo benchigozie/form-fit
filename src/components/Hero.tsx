@@ -46,17 +46,17 @@ function Hero() {
                     </a>
                 </button>
             </motion.div>
-            <div className="bg-black/50 w-screen h-screen absolute"></div>
+            <div className="bg-black/50 w-full h-screen absolute"></div>
             <motion.div
-                className="flex absolute z-20 gap-20 md:gap-[800px] translate-y-48 md:translate-y-30"
+                className="flex absolute z-20 gap-16 md:gap-[800px] translate-y-48 md:translate-y-30"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 3, ease: "easeOut" }}
             >
-                <div className="overflow-hidden w-24 md:w-32 h-36 md:h-42 bg-my-gray border-2 border-my-light-blue/50 rounded-md -rotate-[35deg]">
+                <div className="overflow-hidden w-20 md:w-32 h-32 md:h-42 bg-my-gray border-2 border-my-light-blue/50 rounded-md -rotate-[35deg]">
                     <Image src={hero3} alt="" />
                 </div>
-                <div className="overflow-hidden w-24 md:w-32 h-36 md:h-42 bg-my-gray border-2 border-my-light-blue/50 rounded-md rotate-[35deg]">
+                <div className="overflow-hidden w-20 md:w-32 h-32 md:h-42 bg-my-gray border-2 border-my-light-blue/50 rounded-md rotate-[35deg]">
                     <Image src={hero4} alt="" />
                 </div>
             </motion.div>
