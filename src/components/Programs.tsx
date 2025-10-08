@@ -2,7 +2,7 @@ function Programs() {
     return (
         <section>
             <div className="max-w-(--max-width) mx-auto py-20 px-3 font-secondary bg-my">
-                <h2 className="text-center text-3xl">OUR PROGRAMS</h2>
+                <h2 className="text-center text-3xl md:text-5xl">OUR PROGRAMS</h2>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-14 text-lg">
                     <div className="bg-[url(/images/bodybuilding.webp)] h-72 flex items-center justify-center bg-cover bg-center rounded-lg shadow-lg relative">
                         <h3 className="z-10">BODYBUILDING</h3>

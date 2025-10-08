@@ -34,7 +34,7 @@ const testimonials: Testimonial[] = [
     },
     {
         name: "Amara Nwosu",
-        info: "Yoga & Wellness Enthusiast",
+        info: "Yoga Enthusiast",
         text: "FormFit helped me rediscover the balance I was missing. The yoga instructors are patient, and the atmosphere is so welcoming. It’s not just a gym — it’s a community that encourages you to grow physically and mentally.",
         rating: 5,
         image: person3Image,
@@ -55,7 +55,7 @@ function Testimonials() {
     return (
         <section className="bg-my-gray">
             <div className="max-w-(--max-width) mx-auto py-20 px-3">
-                <h2 className="text-3xl md:text-6xl font-secondary mb-14 text-center">WHAT OUR <span className="text-my-light-blue">CLIENTS</span> SAY</h2>
+                <h2 className="text-3xl md:text-5xl font-secondary mb-14 text-center">WHAT OUR <span className="text-my-light-blue">CLIENTS</span> SAY</h2>
                 <div className="glass bg-white/30 backdrop-blur-lg rounded-lg flex flex-col">
                     <div className="p-6 md:p-10 rounded-t-lg">
                         <div className="flex gap-4 mb-6">
@@ -78,16 +78,16 @@ function Testimonials() {
                                 {'\u2605'.repeat(currentTestimonial.rating)}                            </p>
                         </div>
                     </div>
-                    <div className="grid grid-cols-4 px-4 md:px-6 gap-4 rounded-b-lg glass bg-white/20 backdrop-blur-md">
+                    <div className="grid grid-cols-4 px-4 md:px-6 rounded-b-lg glass bg-white/20 backdrop-blur-md divide-white/45 divide-x-1">
                         {
                             testimonials.map((testimonial, index) => {
 
                                 const isActive = currentTestimonial.name === testimonial.name;
 
                                 return (
-                                    <div key={index} className="flex gap-4 relative py-4 md:py-6 hover:cursor-pointer" onClick={() => setCurrentTestimonial(testimonial)}>
-                                        <div className="w-12 h-12 md:w-14 md:h-14 bg-my-gray rounded-full flex items-center justify-center">
-                                            <Image src={testimonial.image} alt={testimonial.name} className="rounded-full" />
+                                    <div key={index} className="flex gap-4 relative p-2 md:px-4 md:py-6 hover:cursor-pointer" onClick={() => setCurrentTestimonial(testimonial)}>
+                                        <div className="w-11 h-11 md:w-14 md:h-14 rounded-full flex items-center justify-center">
+                                            <Image src={testimonial.image} alt={testimonial.name} className="rounded-full bg-my-gray" />
                                         </div>
                                         <div className="hidden lg:block">
                                             <p>{testimonial.name}</p>

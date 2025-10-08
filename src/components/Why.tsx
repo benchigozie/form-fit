@@ -3,7 +3,7 @@ function Why() {
   return (
     <section className="bg-my-black">
       <div className="max-w-(--max-width) mx-auto py-20 px-4">
-        <h2 className="text-3xl md:text-6xl font-secondary mb-14 text-center">WHY GO WITH US?</h2>
+        <h2 className="text-3xl md:text-5xl font-secondary mb-14 text-center">WHY GO WITH US?</h2>
         <div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div className="bg-[url(/images/equipment.webp)] bg-cover bg-center rounded-lg shadow-lg px-8 py-20 relative">

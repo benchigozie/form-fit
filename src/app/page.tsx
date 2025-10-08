@@ -1,4 +1,5 @@
 import About from "@/components/About";
+import FAQS from "@/components/FAQS";
 import Hero from "@/components/Hero";
 import Programs from "@/components/Programs";
 import Testimonials from "@/components/Testimonials";
@@ -13,6 +14,7 @@ function Home() {
       <Why />
       <Testimonials />
       <Programs />
+      <FAQS />
     </div>
   )
 }
