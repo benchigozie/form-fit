@@ -59,8 +59,9 @@ function Testimonials() {
                 <div className="glass bg-white/30 backdrop-blur-lg rounded-lg flex flex-col">
                     <div className="p-6 md:p-10 rounded-t-lg">
                         <div className="flex gap-4 mb-6">
-                            <div className="w-17 h-17 bg-my-gray rounded-full flex items-center justify-center">
-                                <Image src={currentTestimonial.image} alt={currentTestimonial.name} className="rounded-full" />
+                            <div className="w-17 h-17 bg-my-gray rounded-full flex items-center justify-center relative">
+                                <Image src={currentTestimonial.image} alt={currentTestimonial.name} className="rounded-full z-10" />
+                                <div className="bg-white text-lg absolute top-0 left-0 -z-10 blur-md w-full h-full rounded-full">ddd</div>
                             </div>
                             <div>
                                 <p>{currentTestimonial.name}</p>
@@ -75,7 +76,8 @@ function Testimonials() {
                                 {'\u2605'.repeat(currentTestimonial.rating)}
                             </p>
                             <p className="text-white text-lg absolute top-0 left-0 -z-10 blur-[6px]">
-                                {'\u2605'.repeat(currentTestimonial.rating)}                            </p>
+                                {'\u2605'.repeat(currentTestimonial.rating)}
+                            </p>
                         </div>
                     </div>
                     <div className="grid grid-cols-4 px-4 md:px-6 rounded-b-lg glass bg-white/20 backdrop-blur-md divide-white/45 divide-x-1">
