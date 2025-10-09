@@ -1,16 +1,44 @@
+"use client"
+
 import Image from "next/image";
-import { use } from "react";
 import aboutImage from '../../public/images/about.webp';
+import { motion } from "framer-motion";
+
 
 function About() {
     return (
         <section className="bg-my-gray">
             <div className="max-w-(--max-width) mx-auto">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 py-20 px-4">
-                    <div className="">
+                    <motion.div
+                        initial={{ x: -100, opacity: 0 }}
+                        whileInView={{ x: 0, opacity: 1 }}
+                        transition={{ 
+                            duration: 0.8, 
+                            ease: "easeOut",
+                            type: "spring",
+                            stiffness: 120, 
+                            damping: 12, 
+                            bounce: 0.4, 
+                        }}
+                        viewport={{ once: true, amount: 0.4 }}
+                    >
                         <Image src={aboutImage} alt="about Image" />
-                    </div>
-                    <div className="flex flex-col">
+                    </motion.div>
+                    <motion.div
+                        initial={{ x: 100, opacity: 0 }}
+                        whileInView={{ x: 0, opacity: 1 }}
+                        transition={{ 
+                            duration: 0.8, 
+                            ease: "easeOut",
+                            type: "spring",
+                            stiffness: 120, 
+                            damping: 12, 
+                            bounce: 0.4, 
+                        }}
+                        viewport={{ once: true, amount: 0.4 }}
+                        className="flex flex-col"
+                    >
                         <h2 className="md:text-start text-center text-3xl md:text-5xl font-secondary mb-4">
                             BECOME A WARRIOR
                         </h2>
@@ -29,7 +57,7 @@ function About() {
                                 </div>
                             </ul>
                         </div>
-                    </div>
+                    </motion.div>
                 </div>
             </div>
         </section>
