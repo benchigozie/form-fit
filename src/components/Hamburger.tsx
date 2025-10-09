@@ -35,19 +35,19 @@ function Hamburger() {
                             className="glass backdrop-blur-lg bg-white/30 absolute top-12 right-0 rounded-md z-40"
                         >
                             <ul className="rounded-md shadow-lg w-40 flex flex-col glass">
-                                <li className="border-b border-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
+                                <li className="border-b border-my-orange-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
                                     <Link href="/" className="p-3">Home</Link>
                                 </li>
-                                <li className="border-b border-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
+                                <li className="border-b border-my-orange-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
                                     <Link href="/#about" className="p-3">About</Link>
                                 </li>
-                                <li className="border-b border-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
+                                <li className="border-b border-my-orange-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
                                     <Link href="/get-started" className="p-3">Pricing</Link>
                                 </li>
-                                <li className="border-b border-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
+                                <li className="border-b border-my-orange-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
                                     <Link href="#contact" className="p-3">Contact</Link>
                                 </li>
-                                <li className="border-b border-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
+                                <li className="p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
                                     <Link href="/#programs" className="p-3">Programs</Link>
                                 </li>
                             </ul>

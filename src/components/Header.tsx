@@ -39,7 +39,9 @@ function Header() {
         </nav>
         <div className='glass backdrop-blur-md bg-white/30 p-[6px] rounded-md hidden md:block'>
           <button className='bg-my-deep-blue px-4 py-[6px] hover:bg-my-light-blue transition-colors duration-300 hover:cursor-pointer'>
-            Let's Go
+            <Link href="/get-started">
+              Let's Go
+            </Link>
           </button>
         </div>
         <div className='md:hidden'>
