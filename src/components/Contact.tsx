@@ -8,7 +8,7 @@ function Contact() {
     <section className='bg-gradient-to-tr from-black via-neutral-900 to-black'>
       <div className='max-w-(--max-width) mx-auto px-4 sm:px-6 lg:px-8 py-20'>
         <h2 className='text-3xl md:text-5xl font-secondary text-center'>CONTACT</h2>
-        <div className='grid grid-cols-1 md:grid-cols-3 gap-10 mt-10 '>
+        <div className='grid grid-cols-1 md:grid-cols-3 gap-10 mt-14 '>
           <div>
             <h3 className='font-semibold'>Address</h3>
             <p>W73X+C4X Thorsby, Alabama, USA</p>
