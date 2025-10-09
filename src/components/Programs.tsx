@@ -29,7 +29,7 @@ function Programs() {
       };
 
     return (
-        <section>
+        <section id="programs">
             <div className="max-w-(--max-width) mx-auto py-20 px-3 font-secondary bg-my">
                 <h2 className="text-center text-3xl md:text-5xl">OUR PROGRAMS</h2>
                 <motion.div 

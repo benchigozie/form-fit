@@ -38,7 +38,9 @@ function Hero() {
                 animate={{ opacity: 1 }}
                 transition={{ duration: 2, ease: "easeOut" }}
             >
-                <button className="bg-my-deep-blue hover:bg-my-light-blue p-3 cursor-pointer">Start your journey</button>
+                <button className="bg-my-deep-blue hover:bg-my-light-blue p-3 cursor-pointer">
+                    <Link href="/get-started">Start your journey</Link>
+                </button>
                 <button className="bg-my-orange-white  hover:bg-my-blue-white text-my-gray p-3 cursor-pointer">
                     <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
                         <PlayCircle className="w-5 h-5 text-my-gray inline mr-2" />

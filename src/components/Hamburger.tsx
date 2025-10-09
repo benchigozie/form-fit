@@ -39,16 +39,16 @@ function Hamburger() {
                                     <Link href="/" className="p-3">Home</Link>
                                 </li>
                                 <li className="border-b border-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
-                                    <Link href="/" className="p-3">About</Link>
+                                    <Link href="/#about" className="p-3">About</Link>
                                 </li>
                                 <li className="border-b border-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
-                                    <Link href="/" className="p-3">Pricing</Link>
+                                    <Link href="/get-started" className="p-3">Pricing</Link>
                                 </li>
                                 <li className="border-b border-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
-                                    <Link href="/" className="p-3">Contact</Link>
+                                    <Link href="#contact" className="p-3">Contact</Link>
                                 </li>
                                 <li className="border-b border-white p-3 hover:bg-my-light-blue hover:cursor-pointer transition-colors duration-300">
-                                    <Link href="/" className="p-3">Programs</Link>
+                                    <Link href="/#programs" className="p-3">Programs</Link>
                                 </li>
                             </ul>
                         </motion.div>
