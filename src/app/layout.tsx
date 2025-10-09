@@ -16,7 +16,7 @@ export const metadata = {
     title: "Form Fit",
     description:
       "Become a Warrior with Form Fit - Your Ultimate Fitness Hub.",
-    url: "https://formfit.example.com",
+    url: "https://form-fit.vercel.app/",
     siteName: "Form Fit",
     images: [
       {
